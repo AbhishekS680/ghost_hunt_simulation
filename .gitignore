@@ -1,0 +1,18 @@
+# Compiled object files
+*.o
+
+# Executables
+hunt
+a.out
+
+# macOS system files
+.DS_Store
+
+# Debug symbols (if generated)
+*.dSYM/
+
+# VSCode
+.vscode/
+
+# Temporary files
+*.swp

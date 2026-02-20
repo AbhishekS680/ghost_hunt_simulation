@@ -14,4 +14,3 @@ This C program is inspired by a game called "Phasmophobia". This program creates
 4. From the same directory, run the executable using this command: './hunt'
 5. Once it's running, just follow the program instructions!
 6. When you're done, use 'make clean' to remove the .o files and the generated log files.
-# ghost_hunt_simulation
